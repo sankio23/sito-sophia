@@ -10,7 +10,7 @@ from canonici import SITO, indirizzo
 ESCLUSE = ('stampa/', '_da_cancellare/')
 PRIORITA = {'index.html':'1.0', 'offerta.html':'0.9', 'ammissione.html':'0.9',
             'piano-baccalaureato.html':'0.9', 'piano-licenza.html':'0.9',
-            'studiare.html':'0.8', 'istituto.html':'0.8', 'docenti.html':'0.8',
+            'studiare.html':'0.8', 'istituto.html':'0.8', 'cultura.html':'0.9', 'docenti.html':'0.8',
             'ricerca.html':'0.8', 'fondazione/index.html':'0.7'}
 
 def main():

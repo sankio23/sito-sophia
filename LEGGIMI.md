@@ -247,3 +247,15 @@ e in ogni anno la somma dei crediti coincide con il totale dichiarato nel PDF.
 Nel piano della Licenza cinque insegnamenti sono attribuiti a «Docente di
 Economia» e uno a «Contrattista». Non sono persone: non generano una pagina
 docente e non sono collegati. Nelle schede corso compare una nota esplicita.
+
+## Revisione del 29 dicembre 2026
+
+Criterio: ogni affermazione culturale rimanda a qualcosa di verificabile (un
+corso, un centro, un'esperienza), e ogni pagina informativa dice anche perché.
+
+- `cultura.html` è nuova: le sei parole (unità, relazionalità, umanesimo,
+  apertura, transdisciplinarità, transculturalità) con i rimandi. La home e
+  `en/index.html` le riprendono in forma breve.
+- Le scadenze 2026/2027 sono segnate come scadute. Quando ci sono le nuove date
+  vanno aggiornate in `offerta`, `studiare`, `ammissione`, `candidatura`, `news`.
+- I 60 Paesi e gli 800 abitanti sono dati di Loppiano, non dell'ateneo.

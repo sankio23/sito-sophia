@@ -1329,3 +1329,44 @@ nav.main > ul > li.nav-sostieni > a[aria-current="page"]{
   /* su schermi stretti anche il titolo del marchio va a capo pulito */
   .fond-marchio{font-size:14px}
 }
+
+
+/* ══════════════════════════════════════════════════════════════════
+   LA CULTURA DI SOPHIA — le sei parole (home, cultura.html, en/)
+   ══════════════════════════════════════════════════════════════════ */
+.sei .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sei-griglia{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid var(--color-border-strong)}
+.sei-voce{display:block;padding:30px 28px 32px;border-bottom:1px solid var(--color-border-strong);border-right:1px solid var(--color-border);transition:background var(--dur-md) var(--ease)}
+.sei-voce:nth-child(3n){border-right:0}
+.sei-voce h3{font-size:25px}
+.sei-voce p{margin-top:10px;color:var(--color-text-body);font-size:16px}
+a.sei-voce:hover{background:var(--color-bg-alt)}
+a.sei-voce:hover h3{color:var(--color-link)}
+
+.parole{padding-top:0}
+.parole .chips{justify-content:center;margin:0 0 20px}
+.parola{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;padding:52px 0;border-top:1px solid var(--color-border-strong)}
+.parola-nome{display:flex;gap:18px;align-items:baseline}
+.parola-num{font-family:var(--font-heading);font-size:18px;color:var(--color-text-eyebrow)}
+.parola h2{font-size:clamp(30px,3.5vw,42px)}
+.parola-motto{font-family:var(--font-heading);font-size:23px;line-height:1.35;color:var(--sophia-navy);margin-bottom:12px}
+.parola-testo>p:not([class]){color:var(--color-text-prose);max-width:60ch}
+.parola-dove{margin:24px 0 6px;font-size:14px;font-weight:500;color:var(--color-text-eyebrow)}
+.parola ul{list-style:none}
+.parola li a{display:inline-block;padding:6px 0;color:var(--color-link);text-decoration:underline;text-decoration-color:var(--sophia-lavender);text-underline-offset:4px}
+.parola li a:hover{text-decoration-color:currentColor}
+
+.spotlight .media-dati{display:flex;flex-direction:column;justify-content:center;gap:28px;padding:48px;color:var(--color-text-on-dark)}
+.media-dati p{display:flex;align-items:baseline;gap:20px}
+.spotlight .media-dati b{font-family:var(--font-heading);font-weight:400;font-size:52px;line-height:1;color:var(--color-accent);min-width:128px}
+.spotlight .media-dati span{color:var(--color-text-on-dark-soft);font-size:17px}
+.laurea-sede b{font-weight:500;color:var(--color-text)}
+
+@media(max-width:860px){
+  .sei-griglia{grid-template-columns:1fr}
+  .sei-voce{border-right:0;padding:22px 4px}
+  .parola{grid-template-columns:1fr;gap:16px;padding:36px 0}
+  .parole .chips{justify-content:flex-start}
+  .spotlight .media-dati{padding:36px 28px}
+  .spotlight .media-dati b{font-size:42px;min-width:100px}
+}

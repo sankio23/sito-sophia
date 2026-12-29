@@ -492,8 +492,8 @@ def blocco_titolo(ind):
     # NOTA INTERNA: la frase sull'accesso all'albo va confermata dalla Segreteria
     # prima del lancio (classe L-24, esame di Stato, sezione dell'albo).
     albo = ('''<p>La laurea statale in classe L-24 è il titolo che apre il percorso professionale
-    in psicologia: dà accesso alle lauree magistrali in Psicologia e, superato l\u2019esame di
-    Stato, all\u2019albo degli psicologi.</p>'''
+    in psicologia: dà accesso alle lauree magistrali in Psicologia (LM-51), oggi abilitanti alla
+    professione di psicologo.</p>'''
             if 'Psicologia' in ind['nome'] else '')
     return f'''
 <section>
@@ -1129,7 +1129,7 @@ def genera_404():
       <a class="card" href="offerta.html"><h3>Offerta formativa</h3>
         <p>Baccalaureato, Licenza magistrale, dottorato e percorsi brevi.</p></a>
       <a class="card" href="ammissione.html"><h3>Ammissione</h3>
-        <p>Come si entra a Sophia, scadenze e documenti.</p></a>
+        <p>Come si entra a Sophia: requisiti e documenti.</p></a>
       <a class="card" href="contatti.html"><h3>Contatti</h3>
         <p>Le due sedi, i recapiti e il modulo per scriverci.</p></a>
     </div>

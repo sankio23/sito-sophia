@@ -6,7 +6,7 @@ scritte a mano) sia da genera.py (pagine generate)."""
 SEZIONI = {
  'istituto': ("L'Istituto", [
     ('Chi siamo', 'istituto.html'),
-    ('Vision e mission', 'istituto.html#vision'),
+    ('La cultura di Sophia', 'cultura.html'),
     ('La nostra storia', 'istituto.html#storia'),
     ('Vita del campus', 'campus.html'),
     ('Docenti', 'docenti.html'),
