@@ -1370,3 +1370,6 @@ a.sei-voce:hover h3{color:var(--color-link)}
   .spotlight .media-dati{padding:36px 28px}
   .spotlight .media-dati b{font-size:42px;min-width:100px}
 }
+
+/* sulle fasce lavanda le schede delle news restano bianche */
+.news{background:var(--color-surface)}

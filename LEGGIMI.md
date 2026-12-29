@@ -259,3 +259,11 @@ corso, un centro, un'esperienza), e ogni pagina informativa dice anche perché.
 - Le scadenze 2026/2027 sono segnate come scadute. Quando ci sono le nuove date
   vanno aggiornate in `offerta`, `studiare`, `ammissione`, `candidatura`, `news`.
 - I 60 Paesi e gli 800 abitanti sono dati di Loppiano, non dell'ateneo.
+
+### Secondo passaggio: semplicità
+
+- Menu ridotto (da 36 a 16 voci) e identico su tutte le pagine; le sottosezioni
+  stanno nella barra sotto l'intestazione (`strumenti/barre.py`).
+- Home in sei blocchi: apertura, sei parole, due corsi, tre rimandi,
+  appuntamenti, contatto. Prima di aggiungerne uno, toglierne un altro.
+- Le testimonianze stanno solo in `fondazione/index.html#voci`.
