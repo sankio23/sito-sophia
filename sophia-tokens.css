@@ -27,6 +27,11 @@
    @font-face { font-family:"Windsor";  src:url("fonts/Windsor-Light.woff2")  format("woff2"); font-weight:300; font-display:swap }
    ------------------------------------------------------------ */
 
+@font-face{font-family:"Fraunces";src:url("fonts/fraunces.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("fonts/source-sans-3.woff2") format("woff2");font-weight:200 900;font-display:swap}
+/* Fraunces riprende il disegno di Windsor, Source Sans 3 la chiarezza di
+   Frutiger: sostituti liberi finché non c'è la licenza dei font di marchio. */
+
 :root {
 
   /* === 1. PALETTE DI MARCHIO ================================
@@ -105,8 +110,8 @@
   --center-politics-hr:     #B10000;  /* Politics and Human Rights */
 
   /* === 4. TIPOGRAFIA ======================================== */
-  --font-heading: "Windsor", "Windsor Light", Georgia, "Times New Roman", serif;
-  --font-body:    "Frutiger", "Frutiger LT", "Segoe UI", "Open Sans", system-ui, -apple-system, sans-serif;
+  --font-heading: "Windsor", "Fraunces", Georgia, serif;
+  --font-body:    "Frutiger", "Source Sans 3", system-ui, sans-serif;
 
   /* === 5. MOVIMENTO =========================================
      Una sola scala di durate e una sola curva. Il senso di
@@ -125,9 +130,9 @@
   --dur-xl: 900ms;   /* dissolvenze del media */
 
   /* === 6. FORMA E SPAZIO ==================================== */
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
 
   --header-h: 78px;          /* altezza della barra fissa */
   --util-h:   38px;          /* barra di servizio */

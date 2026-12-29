@@ -135,140 +135,101 @@
 </header>
 <main id="contenuto">
 
-<!-- ============================================================
-     HERO CON MEDIA
-     Il <video> non ha src diretti: le sorgenti stanno in data-src
-     e vengono attivate dallo script solo se l'utente non ha chiesto
-     meno animazioni, lo schermo è grande e la connessione non è
-     lenta. Altrimenti resta il poster, che è già sufficiente.
-
-     ============================================================ -->
-<section class="hero-media">
+<!-- Apertura. Il video è montato dal filmato istituzionale: solo luoghi e
+     vita di Sophia, senza interviste. Parte dallo script sui grandi schermi. -->
+<section class="hero-media apertura">
   <div class="hero-bg" data-hero-video>
-    <video muted loop playsinline autoplay preload="none"
-           disablepictureinpicture disableremoteplayback
+    <video muted loop playsinline autoplay preload="none" disablepictureinpicture disableremoteplayback
            poster="media/hero-sophia-poster.jpg" aria-hidden="true" tabindex="-1">
-      <source data-src="media/hero-sophia.mp4"  type="video/mp4">
       <source data-src="media/hero-sophia.webm" type="video/webm">
+      <source data-src="media/hero-sophia.mp4"  type="video/mp4">
     </video>
-    <img class="hero-poster" src="media/hero-sophia-poster.jpg" alt="" width="1152" height="564" fetchpriority="high">
+    <img class="hero-poster" src="media/hero-sophia-poster.jpg" alt="" width="1728" height="759" fetchpriority="high">
   </div>
   <div class="hero-veil"></div>
   <button class="media-toggle" type="button" aria-pressed="false" hidden>❚❚ Metti in pausa</button>
-
   <div class="wrap">
-    <p class="eyebrow light">Loppiano · Firenze</p>
-    <h1>La cultura <em>dell'unità</em> dentro l'università.</h1>
-    <p class="lead">Una comunità accademica internazionale in cui persone, discipline e culture diverse studiano insieme. Per capire il nostro tempo, e per prendersene cura.</p>
-    <div class="cta">
+    <h1>Le grandi domande non si studiano da soli.</h1>
+    <div class="apertura-piede">
+      <p>Sophia è un'università internazionale tra Loppiano e Firenze. Filosofia, teologia, psicologia ed economia vi lavorano insieme, come le persone che le studiano.</p>
       <a class="btn btn-gold" href="offerta.html">Scopri i corsi</a>
-      <a class="btn btn-ghost-light" href="cultura.html">La cultura di Sophia</a>
     </div>
   </div>
 </section>
 
-
-<!-- ---- La cultura: le sei parole. Ognuna porta alla pagina che la spiega
-     e la collega a corsi, centri ed esperienze reali. ---- -->
-<section id="idea" class="sei">
-  <div class="wrap">
-    <div class="section-head center">
-      <p class="eyebrow">La cultura di Sophia</p>
-      <h2>Un sapere che nasce dalle relazioni</h2>
-      <p>È l'intuizione di Chiara Lubich da cui è nata Sophia. La raccontiamo in sei parole.</p>
+<!-- Il manifesto: le sei parole dentro una frase sola. Passando su una
+     parola cambia la fotografia nel rombo (il segno del marchio). -->
+<section class="manifesto" data-manifesto>
+  <div class="largo">
+    <div class="manifesto-testo">
+      <h2>Cerchiamo un'<a href="cultura.html#unita" data-foto="0">unità</a> che non cancelli le differenze. Partiamo dalla <a href="cultura.html#relazionalita" data-foto="1">relazionalità</a>, perché nessuno si comprende da solo. Crediamo in un <a href="cultura.html#umanesimo" data-foto="2">umanesimo</a> all'altezza delle macchine che costruiamo, nell'<a href="cultura.html#apertura" data-foto="3">apertura</a> di chi conosce la propria identità, in una <a href="cultura.html#transdisciplinarita" data-foto="4">transdisciplinarità</a> rigorosa e in una <a href="cultura.html#transculturalita" data-foto="5">transculturalità</a> vissuta ogni giorno.</h2>
+      <p>È la cultura dell'unità, nata dall'intuizione di Chiara Lubich. <a href="cultura.html">Leggi che cosa significa</a></p>
     </div>
-    <div class="sei-griglia">
-      <a class="sei-voce" href="cultura.html#unita"><h3>Unità</h3><p>Mettere in rapporto persone, popoli e saperi senza cancellarne le differenze.</p></a>
-      <a class="sei-voce" href="cultura.html#relazionalita"><h3>Relazionalità</h3><p>Un tema di studio e un modo di stare in aula: ascolto, reciprocità, confronto.</p></a>
-      <a class="sei-voce" href="cultura.html#umanesimo"><h3>Umanesimo</h3><p>La persona intera, e l'umanità come una sola famiglia.</p></a>
-      <a class="sei-voce" href="cultura.html#apertura"><h3>Apertura</h3><p>Un'identità cristiana che incontra altre Chiese, religioni e convinzioni.</p></a>
-      <a class="sei-voce" href="cultura.html#transdisciplinarita"><h3>Transdisciplinarità</h3><p>Discipline diverse sullo stesso problema, ciascuna con il proprio rigore.</p></a>
-      <a class="sei-voce" href="cultura.html#transculturalita"><h3>Transculturalità</h3><p>Culture che si incontrano, imparano l'una dall'altra e creano uno spazio nuovo.</p></a>
-    </div>
-    <p style="text-align:center;margin-top:34px"><a class="btn btn-ghost" href="cultura.html">Scopri che cosa significano</a></p>
+    <div class="rombo-foto"><img src="media/vere/libri.webp" alt="Libri dell'Istituto" width="1318" height="759" class="su" loading="lazy"><img src="media/vere/dialogo.webp" alt="Un colloquio nel parco del campus" width="1728" height="759" loading="lazy"><img src="media/vere/appunti.webp" alt="Appunti di lezione" width="1728" height="759" loading="lazy"><img src="media/vere/accoglienza.webp" alt="L'accoglienza in Istituto" width="1728" height="759" loading="lazy"><img src="media/vere/scaffali.webp" alt="La biblioteca" width="1728" height="759" loading="lazy"><img src="media/vere/aula.webp" alt="In aula" width="1728" height="759" loading="lazy"></div>
   </div>
 </section>
 
-<section class="corsi-laurea" id="offerta">
-  <div class="wrap">
-    <div class="section-head center">
-      <h2>Che cosa puoi studiare</h2>
-      <p>Una triennale e una magistrale, con la possibilità del doppio titolo insieme all'Università di Perugia.</p>
-    </div>
-    <div class="laurea-griglia">
-      <article class="laurea">
-        <p class="laurea-classe">Triennale · Firenze · 3 anni</p>
-        <h3>Baccalaureato in Filosofia e Scienze Umane</h3>
-        <p class="laurea-testo">Filosofia, psicologia e scienze umane per capire le persone e il loro tempo.</p>
-        <p class="laurea-sede"><b>Dopo:</b> magistrali in filosofia e in psicologia, educazione, servizi alla persona.</p>
-        <div class="laurea-azioni"><a class="btn btn-gold" href="offerta.html#baccalaureato">Scopri il corso</a></div>
-      </article>
-      <article class="laurea">
-        <p class="laurea-classe">Magistrale · Loppiano · 2 anni</p>
-        <h3>Licenza in Filosofia, Economia di Comunione e Ambiente</h3>
-        <p class="laurea-testo">Pensare e costruire un'economia attenta alle persone e all'ambiente.</p>
-        <p class="laurea-sede"><b>Dopo:</b> imprese e organizzazioni, terzo settore, istituzioni, dottorato.</p>
-        <div class="laurea-azioni"><a class="btn btn-gold" href="offerta.html#magistrale">Scopri il corso</a></div>
-      </article>
-    </div>
-    <p class="laurea-oltre">C'è anche la <a href="dottorato.html">Scuola di Dottorato</a>.</p>
+<section class="domanda" id="offerta">
+  <div class="domanda-foto"><img src="media/vere/aula.webp" alt="Una lezione a Sophia" width="1728" height="759" loading="lazy"></div>
+  <div class="domanda-testo">
+    <h2>Chi siamo, quando siamo in relazione?</h2>
+    <h3>Baccalaureato in Filosofia e Scienze Umane</h3>
+    <p>Tre anni a Firenze tra filosofia, psicologia e teologia. Due indirizzi su tre danno anche la laurea dell'Università di Perugia. Da qui si prosegue in filosofia o in psicologia, oppure si lavora nell'educazione e nei servizi alla persona.</p>
+    <a class="filo" href="offerta.html#baccalaureato">Il corso triennale</a>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="cards c3">
-      <a class="card" href="ricerca.html" style="display:block"><h3>La ricerca</h3><p>Pace, diritti, economia, dialogo: discipline diverse sugli stessi problemi.</p><span class="more">Vai alla ricerca →</span></a>
-      <a class="card" href="campus.html" style="display:block"><h3>Il campus</h3><p>A Loppiano, tra le colline toscane, con persone di tante culture.</p><span class="more">Vai al campus →</span></a>
-      <a class="card" href="dialogo.html" style="display:block"><h3>Gli incontri</h3><p>Lezioni pubbliche, formazione per insegnanti e corsi online.</p><span class="more">Partecipa →</span></a>
+<section class="domanda scura">
+  <div class="domanda-foto"><img src="media/vere/polo.webp" alt="Un incontro al Polo Lionello Bonfanti, vicino a Loppiano" width="1728" height="759" loading="lazy"></div>
+  <div class="domanda-testo">
+    <h2>Un'economia può prendersi cura del mondo?</h2>
+    <h3>Licenza in Filosofia, Economia di Comunione e Ambiente</h3>
+    <p>Due anni a Loppiano, studiando e abitando insieme. Per chi vuole lavorare in imprese, terzo settore e istituzioni, o continuare con il dottorato.</p>
+    <a class="filo" href="offerta.html#magistrale">Il corso magistrale</a>
+  </div>
+</section>
+
+<section class="ricerca-home">
+  <img src="media/vere/scaffali.webp" alt="" width="1728" height="759" loading="lazy">
+  <div class="largo">
+    <h2>Come si costruisce la pace tra popoli, fedi e saperi?</h2>
+    <p>Ci lavorano tre centri di ricerca, <a href="ricerca.html#centri">Evangelii Gaudium, Sophia Global Studies e Politics and Human Rights</a>, e una <a href="dottorato.html">Scuola di Dottorato</a>. Le <a href="dialogo.html">cattedre e gli incontri pubblici</a> portano la discussione fuori dalle aule.</p>
+  </div>
+</section>
+
+<section class="luogo">
+  <div class="largo">
+    <h2>Ottocento persone, sessanta Paesi, una collina toscana.</h2>
+    <p>È Loppiano, la cittadella internazionale dove Sophia è nata. Qui l'incontro tra le culture è la vita di ogni giorno. <a href="campus.html">Vieni a vederla</a></p>
+  </div>
+  <img src="media/vere/gruppo.webp" alt="Studenti e docenti nel parco di Loppiano" width="1318" height="759" loading="lazy">
+</section>
+
+<section class="voce-sola">
+  <figure class="largo">
+    <blockquote>«Sophia nasce per voi e cammina con voi.»</blockquote>
+    <figcaption>Margaret Karram, Presidente del Movimento dei Focolari, agli studenti</figcaption>
+  </figure>
+</section>
+
+<section class="agenda-home">
+  <div class="largo">
+    <a class="agenda-prima" href="dottorato.html#ammissione-phd">
+      <span class="agenda-data">15 febbraio</span>
+      <h2>Ultimo giorno per la domanda di dottorato</h2>
+      <p>Cultura dell'Unità e Scienze Umane. Il colloquio si tiene entro il 15 marzo, anche a distanza.</p>
+    </a>
+    <div class="agenda-altre">
+      <div><h3>Libertà religiosa e sviluppo umano integrale</h3><p>Conferenza internazionale a Loppiano, date da confermare</p></div>
+      <div><h3>Sophia Summer School</h3><p>Estate 2027, programma in preparazione</p></div>
+      <a class="filo" href="news.html">Tutte le news</a>
     </div>
   </div>
 </section>
 
-<!-- ---- Ultime notizie ---- -->
-<section style="background:var(--color-bg-alt)">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Prossimi appuntamenti</h2>
-    </div>
-    <div class="news-grid">
-      <article class="news">
-        <div class="top" style="background:var(--sophia-gold)"></div>
-        <div class="in">
-          <p class="k" style="color:var(--color-accent-ink)">Dottorato</p>
-          <h3><a href="dottorato.html#ammissione-phd">Domande di ammissione al dottorato</a></h3>
-          <p>Titolo di studio, progetto di ricerca, curriculum e una lettera di presentazione. Il colloquio si tiene entro il 15 marzo.</p>
-          <p class="when">Entro il 15 febbraio</p>
-        </div>
-      </article>
-      <article class="news">
-        <div class="top" style="background:var(--center-politics-hr)"></div>
-        <div class="in">
-          <p class="k" style="color:var(--center-politics-hr)">Convegno</p>
-          <h3>Libertà religiosa e sviluppo umano integrale</h3>
-          <p>Conferenza internazionale del centro Politics and Human Rights.</p>
-          <p class="when">Loppiano · date da confermare</p>
-        </div>
-      </article>
-      <article class="news">
-        <div class="top" style="background:var(--center-global-studies)"></div>
-        <div class="in">
-          <p class="k" style="color:var(--sophia-indigo-dark)">Formazione</p>
-          <h3>Sophia Summer School</h3>
-          <p>Una settimana intensiva aperta a studenti e professionisti da tutto il mondo.</p>
-          <p class="when">Estate 2027 · programma in preparazione</p>
-        </div>
-      </article>
-    </div>
-    <div style="margin-top:34px"><a class="btn btn-ghost" href="news.html">Tutte le news</a></div>
-  </div>
-</section>
-
-<!-- ---- Chiamata all'azione finale ---- -->
-<section class="band" id="iscrizioni">
-  <div class="wrap">
-    <h2>Vuoi studiare a Sophia?</h2>
-    <p>Parla con noi: ti aiutiamo a scegliere e ti diciamo come fare domanda.</p>
+<section class="chiusura" id="iscrizioni">
+  <div class="largo">
+    <h2>Vieni a conoscerci.</h2>
     <a class="btn btn-navy" href="contatti.html#iscrizioni">Prenota un colloquio</a>
   </div>
 </section>

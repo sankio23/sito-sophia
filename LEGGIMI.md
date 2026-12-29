@@ -264,6 +264,15 @@ corso, un centro, un'esperienza), e ogni pagina informativa dice anche perché.
 
 - Menu ridotto (da 36 a 16 voci) e identico su tutte le pagine; le sottosezioni
   stanno nella barra sotto l'intestazione (`strumenti/barre.py`).
-- Home in sei blocchi: apertura, sei parole, due corsi, tre rimandi,
-  appuntamenti, contatto. Prima di aggiungerne uno, toglierne un altro.
 - Le testimonianze stanno solo in `fondazione/index.html#voci`.
+
+### Terzo passaggio: registro editoriale
+
+- La home procede per domande, una per volta e a tutta larghezza. Niente griglie
+  di schede: chi aggiunge una sezione le dà una domanda e una fotografia.
+- `media/vere/` contiene fotogrammi del filmato istituzionale (1152 px di
+  origine). Vanno sostituiti con fotografie ad alta risoluzione, stessi nomi.
+- Il video d'apertura è rimontato con sole scene di vita, senza interviste: le
+  misure di contrasto riportate sopra valgono per il montaggio precedente.
+- Caratteri liberi in `fonts/`: Fraunces (al posto di Windsor) e Source Sans 3
+  (al posto di Frutiger), finché mancano le licenze.

@@ -366,3 +366,17 @@
   allinea();
   window.addEventListener('resize', allinea);
 })();
+
+/* Manifesto della home: la parola su cui ci si ferma sceglie la foto. */
+document.addEventListener('DOMContentLoaded', function () {
+  var m = document.querySelector('[data-manifesto]');
+  if (!m) return;
+  var foto = m.querySelectorAll('.rombo-foto img');
+  m.querySelectorAll('[data-foto]').forEach(function (a) {
+    function mostra() {
+      foto.forEach(function (f, i) { f.classList.toggle('su', i === +a.dataset.foto); });
+    }
+    a.addEventListener('pointerenter', mostra);
+    a.addEventListener('focus', mostra);
+  });
+});
