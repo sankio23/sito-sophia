@@ -50,6 +50,7 @@ AREE = [
     ('M-PSI', 'Psicologia'),
     ('M-FIL', 'Filosofia'),
     ('SPS',   'Scienze politiche e sociali'),
+    ('SECS',  'Economia'),
     ('TH',    'Teologia'),
     ('BIB',   'Studi biblici'),
 ]
@@ -197,6 +198,7 @@ def carica():
         anagrafica, categorie = [], []
     staff = _leggi('staff.json', 'staff', [])
     organi = _leggi('organi.json', 'gruppi', [])
+    schede = _leggi('schede-corsi.json', 'schede', {})
 
     piani = []
     corsi = {}
@@ -220,7 +222,8 @@ def carica():
                     sch = corsi.setdefault(c['slug'], {
                         'nome': c['corso'], 'slug': c['slug'], 'ects': c['ects'],
                         'semestre': c['semestre'], 'ssd': c['ssd'], 'esterno': c['esterno'],
-                        'docenti': [], 'da_assegnare': [], 'presenze': []})
+                        'docenti': [], 'da_assegnare': [], 'presenze': [],
+                        'scheda': schede.get(c['slug'])})
                     sch['presenze'].append({
                         'indirizzo': ind['nome'], 'slug_ind': ind['slug'],
                         'doppio': bool(ind['doppio_titolo']), 'anno': n,
@@ -318,7 +321,7 @@ def partner(ateneo, su=''):
     p = PARTNER.get(ateneo)
     if not p:
         return f'<span class="badge badge-oro">Doppio titolo con l\'{esc(ateneo)}</span>'
-    logo = (f'<img src="{su}{p["logo"]}" alt="" width="52" height="52" decoding="async">'
+    logo = (f'<img src="{su}{p["logo"]}" alt="" width="52" height="52" decoding="async" loading="lazy">'
             if p.get('logo') else '')
     dip = f'<span class="partner-dip">{esc(p["sigla"])}</span>' if p.get('sigla') else ''
     return (f'<a class="partner" href="{p["url"]}" target="_blank" rel="noopener noreferrer" '
@@ -629,10 +632,41 @@ def genera_corso(c, su='../'):
     else:
         doc_html = '<p class="esterno-nota">Docenza non ancora assegnata.</p>'
 
-    vuoto = lambda t, n: f'''    <section class="da-compilare">
-      <h2>{t}</h2>
-      <p>Questa sezione non è ancora stata compilata.</p>
-    </section>'''
+    # testi del docente, da dati/schede-corsi.json; chi non li ha ancora
+    # porta una sola riga, non quattro riquadri vuoti
+    sch = c.get('scheda')
+    if sch:
+        def _voci(voci):
+            fuori, aperta = [], False
+            for v in voci:
+                if isinstance(v, dict):
+                    if aperta: fuori.append('      </ul>'); aperta = False
+                    fuori.append(f'      <p><b>{esc(v["t"])}</b></p>')
+                else:
+                    if not aperta: fuori.append('      <ul>'); aperta = True
+                    fuori.append(f'        <li>{esc(v)}</li>')
+            if aperta: fuori.append('      </ul>')
+            return '\n'.join(fuori)
+        def _testo(paragrafi):
+            fuori = []
+            for x in paragrafi:
+                if x.startswith('- '):
+                    fuori.append(f'        <li>{esc(x[2:])}</li>')
+                else:
+                    fuori.append(f'      <p>{esc(x)}</p>')
+            t = '\n'.join(fuori)
+            return re.sub(r'((?:        <li>.*</li>\n?)+)', r'      <ul>\n\1      </ul>\n', t)
+        nota = f'      <p class="form-note">{esc(sch["nota"])}</p>\n' if sch.get('nota') else ''
+        dettagli = f'''      <h2 style="margin-top:0">Contenuti del corso</h2>
+{nota}{_testo(sch['descrizione'])}
+      <h2>Modalit\u00e0 di verifica</h2>
+{_testo(sch['verifica'])}
+      <h2>Bibliografia</h2>
+{_voci(sch['bibliografia'])}'''
+    elif c['esterno']:
+        dettagli = '      <p class="esterno-nota">Programma e bibliografia sono pubblicati dall\u2019Universit\u00e0 degli Studi di Perugia.</p>'
+    else:
+        dettagli = '      <p class="esterno-nota">Programma e bibliografia saranno pubblicati prima dell\u2019inizio del corso.</p>'
 
     corpo = f'''{intestazione(c['nome'], f"Insegnamento · {area(c['ssd'])}", '', None)}
 
@@ -648,7 +682,9 @@ def genera_corso(c, su='../'):
     </div>
     <div class="panel">
       <ul class="deflist">
+        {f'<li><b>Sigla</b><span>{esc(sch["sigla"])}</span></li>' if sch else ''}
         <li><b>Crediti</b><span>{esc(c['ects'])} ECTS</span></li>
+        {f'<li><b>Lezioni</b><span>{esc(sch["ore"])} ore</span></li>' if sch and sch['ore'] else ''}
         <li><b>Semestre</b><span>{esc(c['semestre']) or '—'}</span></li>
         <li><b>Settore</b><span>{esc(c['ssd']) or '—'}</span></li>
         <li><b>Area</b><span>{esc(area(c['ssd']))}</span></li>
@@ -660,10 +696,7 @@ def genera_corso(c, su='../'):
 
 <section style="padding-top:0">
   <div class="narrow prose">
-{vuoto('Obiettivi formativi', 'Va redatta dal docente titolare.')}
-{vuoto('Contenuti del corso', 'Va redatta dal docente titolare.')}
-{vuoto('Modalità di verifica', 'Va redatta dal docente titolare.')}
-{vuoto('Bibliografia', 'Va redatta dal docente titolare.')}
+{dettagli}
   </div>
 </section>'''
     briciole = [('Home', 'index.html'), ('Offerta formativa', 'offerta.html'),
@@ -672,7 +705,7 @@ def genera_corso(c, su='../'):
         '@context': 'https://schema.org', '@type': 'Course',
         'name': c['nome'],
         'description': f"{c['nome']}: insegnamento da {c['ects']} ECTS del "
-                       f"Baccalaureato in Filosofia e Scienze Umane dell'Istituto Universitario Sophia.",
+                       f"corso di {c['presenze'][0]['breve']} dell'Istituto Universitario Sophia.",
         'url': SITO_URL + f"corsi/{c['slug']}.html",
         'provider': ENTE, 'inLanguage': 'it',
         'educationalCredentialAwarded': 'ECTS',

@@ -1340,3 +1340,6 @@ section.people-section{padding:0;margin-top:64px}
 section.people-section:first-child{margin-top:0}
 .people-section > h2{margin-bottom:22px}
 .people-section > h2:has(+ .sub){margin-bottom:6px}
+
+/* --- le cinque parole, in L'Istituto --- */
+@media(min-width:701px){.parole li{display:grid;grid-template-columns:200px 1fr;gap:24px}}

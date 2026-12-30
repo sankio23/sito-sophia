@@ -243,6 +243,12 @@ e in ogni anno la somma dei crediti coincide con il totale dichiarato nel PDF.
 
 ### Titolarità non ancora assegnate
 
-Nel piano della Licenza cinque insegnamenti sono attribuiti a «Docente di
-Economia» e uno a «Contrattista». Non sono persone: non generano una pagina
-docente e non sono collegati. Nelle schede corso compare una nota esplicita.
+Gli insegnamenti di economia sono di Tommaso Mauri (Offerta Accademica 2026-2027).
+Resta «Contrattista» per i corsi interdisciplinari a scelta della Licenza: non è una
+persona, non genera una pagina docente e non è collegato.
+
+### Schede degli insegnamenti
+
+`dati/schede-corsi.json` contiene sigla, ore, contenuti, verifica e bibliografia degli
+insegnamenti del primo anno, dai due fascicoli «Offerta Accademica 2026-2027». I testi
+sono dei docenti. Gli altri insegnamenti mostrano una riga di rimando.

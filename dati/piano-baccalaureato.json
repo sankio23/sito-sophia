@@ -24,6 +24,13 @@
        "ssd": "M-PSI/04"
       },
       {
+       "corso": "Psicologia dello sviluppo II",
+       "docente": "Maria Mirandi",
+       "ects": "5",
+       "semestre": "I",
+       "ssd": "M-PSI/04"
+      },
+      {
        "corso": "Logica e filosofia del linguaggio",
        "docente": "Niccolò Covoni",
        "ects": "6",
@@ -36,13 +43,6 @@
        "ects": "10",
        "semestre": "I",
        "ssd": "M-FIL/06"
-      },
-      {
-       "corso": "Psicologia dello sviluppo II",
-       "docente": "Maria Mirandi",
-       "ects": "5",
-       "semestre": "II",
-       "ssd": "M-PSI/04"
       },
       {
        "corso": "Storia della filosofia II",
@@ -235,6 +235,13 @@
        "ssd": "M-PSI/04"
       },
       {
+       "corso": "Psicologia dello sviluppo II",
+       "docente": "Maria Mirandi",
+       "ects": "5",
+       "semestre": "I",
+       "ssd": "M-PSI/04"
+      },
+      {
        "corso": "Logica e filosofia del linguaggio",
        "docente": "Niccolò Covoni",
        "ects": "6",
@@ -247,13 +254,6 @@
        "ects": "10",
        "semestre": "I",
        "ssd": "M-FIL/06"
-      },
-      {
-       "corso": "Psicologia dello sviluppo II",
-       "docente": "Maria Mirandi",
-       "ects": "5",
-       "semestre": "II",
-       "ssd": "M-PSI/04"
       },
       {
        "corso": "Storia della filosofia II",
@@ -460,6 +460,13 @@
        "ssd": "M-PSI/04"
       },
       {
+       "corso": "Psicologia dello sviluppo II",
+       "docente": "Maria Mirandi",
+       "ects": "5",
+       "semestre": "I",
+       "ssd": "M-PSI/04"
+      },
+      {
        "corso": "Logica e filosofia del linguaggio",
        "docente": "Niccolò Covoni",
        "ects": "6",
@@ -472,13 +479,6 @@
        "ects": "10",
        "semestre": "I",
        "ssd": "M-FIL/06"
-      },
-      {
-       "corso": "Psicologia dello sviluppo II",
-       "docente": "Maria Mirandi",
-       "ects": "5",
-       "semestre": "II",
-       "ssd": "M-PSI/04"
       },
       {
        "corso": "Storia della filosofia II",

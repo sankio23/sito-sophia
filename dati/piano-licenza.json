@@ -11,7 +11,7 @@
      "corsi": [
       {
        "corso": "Psicologia dinamica, relazioni e ambiente",
-       "docente": "Maria Mirandi; Irene Severi",
+       "docente": "Irene Severi",
        "ects": "12",
        "semestre": "II",
        "ssd": "M-PSI/07"
@@ -25,7 +25,7 @@
       },
       {
        "corso": "Economia Politica",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "6",
        "semestre": "II",
        "ssd": "SECS-P/01"
@@ -46,7 +46,7 @@
       },
       {
        "corso": "Logica, teoria dei giochi e felicità",
-       "docente": "Marco Sanchioni",
+       "docente": "Marco Sanchioni; Niccolò Covoni",
        "ects": "3",
        "semestre": "I",
        "ssd": "M-FIL/02"
@@ -60,7 +60,7 @@
       },
       {
        "corso": "Economia civile",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "6",
        "semestre": "II",
        "ssd": "SECS-P/01"
@@ -154,7 +154,7 @@
      "corsi": [
       {
        "corso": "Psicologia dinamica, relazioni e ambiente",
-       "docente": "Maria Mirandi; Irene Severi",
+       "docente": "Irene Severi",
        "ects": "12",
        "semestre": "II",
        "ssd": "M-PSI/07"
@@ -175,7 +175,7 @@
       },
       {
        "corso": "Economia Politica",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "6",
        "semestre": "II",
        "ssd": "SECS-P/01"
@@ -203,7 +203,7 @@
       },
       {
        "corso": "Logica, teoria dei giochi e felicità",
-       "docente": "Marco Sanchioni",
+       "docente": "Marco Sanchioni; Niccolò Covoni",
        "ects": "3",
        "semestre": "I",
        "ssd": "M-FIL/02"
@@ -217,7 +217,7 @@
       },
       {
        "corso": "Economia civile",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "6",
        "semestre": "II",
        "ssd": "SECS-P/01"
@@ -250,14 +250,14 @@
       },
       {
        "corso": "Economia di Comunione",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "6",
        "semestre": "I",
        "ssd": "SECS-P/01"
       },
       {
        "corso": "Etica, dialogo interculturale ed economia di comunione",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "3",
        "semestre": "I",
        "ssd": "SECS-P/01"
@@ -271,7 +271,7 @@
       },
       {
        "corso": "Economia e ambiente",
-       "docente": "Docente di Economia",
+       "docente": "Tommaso Mauri",
        "ects": "6",
        "semestre": "I",
        "ssd": "SECS-P/06"

@@ -1,0 +1,363 @@
+{
+ "_nota": "Schede degli insegnamenti del primo anno, dai due fascicoli «Offerta Accademica 2026-2027» (Baccalaureato e Licenza), testi dei docenti. Modificare qui e rilanciare genera.py.",
+ "schede": {
+  "storia-della-filosofia-i": {
+   "sigla": "FIL 106",
+   "ore": "60",
+   "descrizione": [
+    "Il programma del corso si articola in tre parti:",
+    "- Il problema del fondamento e il senso degli inizi: quando comincia la filosofia?",
+    "- Le linee fondamentali della storia della filosofia tardoantica e medievale.",
+    "- Amore e amicizia nel pensiero antico (Platone e Aristotele).",
+    "Maggiori dettagli sugli autori trattati e indicazioni su ulteriori materiali didattici saranno forniti a lezione dal docente."
+   ],
+   "verifica": [
+    "Al termine del corso, lo studente sarà valutato mediante un esame, che si terrà in forma orale e i cui contenuti comprenderanno gli argomenti trattati a lezione. Durante la prova orale, oltre alla preparazione del candidato verranno valutate anche la padronanza lessicale e la capacità argomentativa e critica con cui i contenuti saranno veicolati."
+   ],
+   "bibliografia": [
+    {
+     "t": "Testo base"
+    },
+    "M. Marianelli, L. Mauro, M. Moschini, G. D’Anna, Anima, corpo, relazioni. Storia della filosofia da una prospettiva antropologica, vol. I, Città Nuova, Roma 2022.",
+    {
+     "t": "Uno dei seguenti libri"
+    },
+    "Platone, Fedro, qualsiasi edizione.",
+    "Aristotele, Etica Nicomachea, Laterza, Roma-Bari 2005 ed edizioni seguenti (Introduzione, libri VIII e IX).",
+    "Pietro Abelardo, Etica, a cura di Maria Teresa Fumagalli Beonio Brocchieri, Mimesis, Milano-Udine 2014."
+   ]
+  },
+  "logica-e-filosofia-del-linguaggio": {
+   "sigla": "FIL 107",
+   "ore": "36",
+   "descrizione": [
+    "Il corso analizza il ruolo del concetto di verità nella teoria del significato e nell’analisi semantica del linguaggio. Attraverso la lettura e il commento di testi di Gottlob Frege, Bertrand Russell, Ludwig Wittgenstein, Alfred Tarski e Willard Van Orman Quine, verrà ricostruito lo sviluppo della riflessione analitica sul significato nel corso del Novecento. Il percorso mostrerà come la nozione di significato venga progressivamente articolata, formalizzata e infine sottoposta a una messa in discussione interna alla stessa tradizione analitica. Particolare attenzione sarà rivolta alle relazioni tra semantica, epistemologia e analisi logica del linguaggio."
+   ],
+   "verifica": [
+    "Elaborato scritto (2000-3000 parole) su un tema concordato con il docente ed esame orale finale sui contenuti del corso."
+   ],
+   "bibliografia": [
+    {
+     "t": "Testi in programma"
+    },
+    "Gottlob Frege “Senso e significato” (1892), in Senso, funzione e concetto. Scritti filosofici 1891-1897, Laterza, Bari 2007, pp. 32-57.",
+    "Bertrand Russell “Sulla denotazione” (1905), in La struttura logica del linguaggio, a cura di A. Bonomi, Bompiani, Milano 1973, pp. 179-195.",
+    "Ludwig Wittgenstein Tractatus Logico-Philosophicus (1921), in Tractatus Logico-Philosophicus e Quaderni 1914-1916, Einaudi, Torino 2009 (fino alla proposizione 4.032).",
+    "Alfred Tarski “La concezione semantica della verità e i fondamenti della semantica” (1944), in Semantica e filosofia del linguaggio, a cura di L. Linsky, Il Saggiatore, Milano 1969, pp. 25-74.",
+    "Willard Van Orman Quine, Parola e oggetto (1960), Il Saggiatore, Milano 1996 (cap. 2).",
+    "Manuale di Filosofia del Linguaggio: Mario Alai, Filosofia Analitica del linguaggio, Mimesis Edizioni, 2021.",
+    "Manuale di Logica: Varzi, Achille C., John Nolt, and Dennis Rohatyn, 2022. Logica. 3rd ed. McGraw-Hill Education.",
+    "Altri testi verranno segnalati durante il corso dal Docente."
+   ]
+  },
+  "storia-della-filosofia-ii": {
+   "sigla": "FIL 111",
+   "ore": "48",
+   "descrizione": [
+    "Prestando particolare attenzione al tema “anima, corpo e relazioni”, il corso ripercorre le linee principali del pensiero moderno: Umanesimo e Rinascimento; Rivoluzione scientifica; Descartes, Spinoza, Malebranche e Leibniz; Hobbes, Locke, Berkeley e Hume; Pascal e Vico; Illuminismo; Kant; Romanticismo; Fichte, Schelling e Hegel; Schopenhauer e Kierkegaard; Feuerbach, Marx e Gramsci; Rosmini, Gioberti e l’Idealismo italiano; Positivismo ed evoluzionismo; Nietzsche; Dall’utilitarismo all’economia civile. Per la parte monografica è previsto l’approfondimento delle tematiche nelle due opere in bibliografia di David Hume."
+   ],
+   "verifica": [
+    "È prevista una valutazione finale orale."
+   ],
+   "bibliografia": [
+    "Dispense dal docente.",
+    "M. Marianelli, L. Mauro, M. Moschini, G. D’Anna (a cura di), Anima, corpo e relazioni. Storia della filosofia da una prospettiva antropologica, Città Nuova, Roma 2023, vol. II: Filosofia Moderna.",
+    "D. Hume, Opere filosofiche. Vol. 1. Trattato sulla natura umana, Laterza, 2008.",
+    "D. Hume, Estratto del Trattato sulla natura umana, Laterza, 2005.",
+    "F. Laudisa, Hume, Carocci Editore, Roma 2009."
+   ]
+  },
+  "filosofia-morale-i": {
+   "sigla": "FIL 231",
+   "ore": "36",
+   "descrizione": [
+    "Il corso intende introdurre gli studenti ai fondamenti della filosofia morale a partire dall’etica degli antichi, assumendo come testo di riferimento, L’etica degli antichi di Mario Vegetti. Una parte monografica sarà dedicata ad Aristotele e all’Etica Nicomachea, con particolare attenzione ai temi della felicità (eudaimonia), della virtù, dell’abitudine, della scelta deliberata, della prudenza, della giustizia e dell’amicizia. L’etica aristotelica sarà presentata come riflessione sulla forma della vita buona e sulla formazione del carattere morale. Nella parte conclusiva, il modello antico sarà confrontato con due grandi paradigmi della modernità morale: la morale kantiana del dovere, dell’autonomia e dell’imperativo categorico, e l’utilitarismo di Jeremy Bentham, fondato sul principio di utilità e sul rapporto tra piacere, dolore e conseguenze dell’azione. Il confronto permetterà di cogliere tre modi diversi di comprendere l’agire morale: la vita virtuosa, il dovere razionale e la massimizzazione dell’utilità."
+   ],
+   "verifica": [
+    "La verifica dell’apprendimento si svolgerà mediante esame orale. Il colloquio accerterà la conoscenza dei testi obbligatori, la comprensione delle principali categorie dell’etica antica e aristotelica, e la capacità di confrontare il modello della virtù con l’etica kantiana del dovere e con l’utilitarismo benthamiano. Il docente spiegherà altri aspetti."
+   ],
+   "bibliografia": [
+    "M. Vegetti, L’etica degli antichi, Laterza, Roma-Bari 2010.",
+    "Aristotele, Etica Nicomachea, Bompiani, Milano 2000.",
+    "I. Kant, Fondazione della metafisica dei costumi, trad. di F. Gonnelli, Laterza, Roma-Bari 1997; testi scelti dalla Critica della ragion pratica, in dispensa.",
+    "J. Bentham, Introduzione ai principi della morale e della legislazione, a cura di S. Primiceri, trad. it. di O. Marcacci, Primiceri Editore, Padova 2020; testi scelti in dispensa.",
+    {
+     "t": "Manuali consigliati"
+    },
+    "Antonio Da Re, Filosofia morale. Storia, teorie, argomenti, Pearson, Milano-Torino 2023.",
+    "Luigi Alici, Filosofia morale, Scholé (Morcelliana), Brescia 2021."
+   ]
+  },
+  "psicologia-generale": {
+   "sigla": "PSI 104",
+   "ore": "72",
+   "descrizione": [
+    "L’insegnamento introduce ai fondamenti teorici, metodologici ed empirici della psicologia generale. Saranno esaminati la nascita della psicologia scientifica, i principali orientamenti teorici e i metodi di ricerca. Il corso approfondisce sensazione e percezione, attenzione, apprendimento, memoria, rappresentazione della conoscenza, pensiero, ragionamento, decisione, soluzione di problemi, motivazione ed emozioni, con attenzione ai rapporti tra cognizione, emozione e azione. Al termine del corso, lo studente saprà utilizzare il lessico della disciplina, distinguere processi e modelli e interpretare semplici evidenze sperimentali."
+   ],
+   "verifica": [
+    "Colloquio orale. La valutazione considererà correttezza delle conoscenze, uso del lessico scientifico, comprensione dei modelli e capacità di applicazione e interpretazione critica."
+   ],
+   "bibliografia": [
+    "Anolli, L., & Legrenzi, P. (2025), Psicologia generale, Il Mulino.",
+    "Cornoldi, C., & Tagliabue, M. (2013), Incontro con la psicologia, Il Mulino."
+   ]
+  },
+  "psicologia-dello-sviluppo-i": {
+   "sigla": "PSI 203",
+   "ore": "",
+   "descrizione": [
+    "Il corso introduce i principali temi della psicologia dello sviluppo secondo una prospettiva evolutiva e del ciclo di vita, con riferimento ai principali modelli teorici classici e contemporanei. Saranno analizzati i processi di crescita nelle diverse fasi dello sviluppo e i fattori biologici, ambientali, familiari, educativi e relazionali che contribuiscono al percorso evolutivo dell’individuo. Verranno approfonditi gli aspetti dello sviluppo prenatale, fisico, motorio e percettivo, insieme ai processi cognitivi, emotivi e sociali, considerando sia le traiettorie di sviluppo tipico sia alcune possibili condizioni di sviluppo atipico. Il corso offrirà inoltre una panoramica sui principali approcci metodologici utili alla comprensione dello sviluppo, con l’obiettivo di fornire conoscenze di base e strumenti interpretativi per leggere le interazioni tra individuo e contesto lungo il ciclo di vita."
+   ],
+   "verifica": [
+    "Prova orale e attività svolte durante il corso."
+   ],
+   "bibliografia": [
+    "Santrock J.W. et al. (2021), Psicologia dello sviluppo, McGraw-Hill, Milano.",
+    "Santrock, J. W., & Baroncelli, A. (2026), Psicologia del ciclo di vita. Un approccio topico, McGraw Hill. ISBN: 9788838612978.",
+    "Le slide o altro materiale messo a disposizione dal docente su Unistudium sono materiali di studio."
+   ],
+   "nota": "Le due parti dell'insegnamento, I e II, si tengono insieme nel primo semestre: 60 ore e 10 ECTS in tutto."
+  },
+  "psicologia-dello-sviluppo-ii": {
+   "sigla": "PSI 204",
+   "ore": "",
+   "descrizione": [
+    "Il corso introduce i principali temi della psicologia dello sviluppo secondo una prospettiva evolutiva e del ciclo di vita, con riferimento ai principali modelli teorici classici e contemporanei. Saranno analizzati i processi di crescita nelle diverse fasi dello sviluppo e i fattori biologici, ambientali, familiari, educativi e relazionali che contribuiscono al percorso evolutivo dell’individuo. Verranno approfonditi gli aspetti dello sviluppo prenatale, fisico, motorio e percettivo, insieme ai processi cognitivi, emotivi e sociali, considerando sia le traiettorie di sviluppo tipico sia alcune possibili condizioni di sviluppo atipico. Il corso offrirà inoltre una panoramica sui principali approcci metodologici utili alla comprensione dello sviluppo, con l’obiettivo di fornire conoscenze di base e strumenti interpretativi per leggere le interazioni tra individuo e contesto lungo il ciclo di vita."
+   ],
+   "verifica": [
+    "Prova orale e attività svolte durante il corso."
+   ],
+   "bibliografia": [
+    "Santrock J.W. et al. (2021), Psicologia dello sviluppo, McGraw-Hill, Milano.",
+    "Santrock, J. W., & Baroncelli, A. (2026), Psicologia del ciclo di vita. Un approccio topico, McGraw Hill. ISBN: 9788838612978.",
+    "Le slide o altro materiale messo a disposizione dal docente su Unistudium sono materiali di studio."
+   ],
+   "nota": "Le due parti dell'insegnamento, I e II, si tengono insieme nel primo semestre: 60 ore e 10 ECTS in tutto."
+  },
+  "filosofia-e-teologia-in-dialogo": {
+   "sigla": "TEO 124",
+   "ore": "36",
+   "descrizione": [
+    "Cosa accade quando la ricerca filosofica della verità incontra la rivelazione cristiana? Non necessariamente uno scontro: spesso, nella storia del pensiero occidentale, un dialogo fecondo tra due tradizioni che interrogano la stessa realtà con approcci e metodi diversi. Questo corso percorre la lunga storia di questo incontro — dalle basi bibliche alla teologia del Logos nei Padri della Chiesa alla grande sintesi scolastica medievale, fino alle trasformazioni della modernità — per mostrare come il rapporto tra fede e ragione abbia assunto forme diverse, mai riducibili a una semplice opposizione. In vari momenti pressioni dal nominalismo, Riforma, Illuminismo, ma anche dalle reazioni nel mondo cristiano a queste pressioni hanno ridisegnato i confini: oggi la domanda rimane aperta. Si affrontano poi i grandi temi del dialogo: il linguaggio su Dio, il male e la sofferenza come aporia comune, il senso della storia, il rapporto tra rivelazione e ragione universale. Nel contesto post-metafisico contemporaneo, là dove la filosofia ha rinunciato alle grandi sintesi e la teologia ha imparato a diffidare delle proprie certezze, entrambe si trovano a pensare ai margini dell’indicibile — e proprio lì si riscoprono interlocutrici fecondi."
+   ],
+   "verifica": [
+    "Verifiche scritte e colloquio."
+   ],
+   "bibliografia": [
+    "Naro M., Introduzione alla Teologia, EDB, Bologna 2020.",
+    "Sesboüé B., Introduzione alla Teologia, Queriniana, Brescia 2019.",
+    "Ratzinger J., Introduzione al Cristianesimo, Queriniana, Brescia 1969."
+   ]
+  },
+  "economia-civile": {
+   "sigla": "ECO 101",
+   "ore": "36",
+   "descrizione": [
+    "Il corso propone un’introduzione storico-teorica all’economia civile, intesa come tradizione che interpreta la vita economica a partire dal nesso tra mercato, società, virtù civili e felicità pubblica. La prima parte sarà dedicata ad Antonio Genovesi e alle Lezioni di economia civile, lette nel contesto dell’Illuminismo italiano e della nascita moderna dell’economia politica. Saranno messi a fuoco fiducia, reciprocità, educazione e legami sociali nella costruzione della ricchezza comune. La seconda parte, invece, affronterà le categorie dell’economia civile contemporanea: gratuità, fiducia, equità, efficienza, beni relazionali, mercato, impresa, lavoro, welfare e bene comune."
+   ],
+   "verifica": [
+    "La verifica consisterà in un colloquio orale finale, volto ad accertare la conoscenza dei testi, degli autori e dei concetti trattati, la capacità di collocarli storicamente e l’uso critico delle categorie dell’economia civile. Potranno essere valorizzati brevi lavori svolti durante il corso."
+   ],
+   "bibliografia": [
+    "A. Genovesi, Lezioni di economia civile, edizione critica a cura di Francesca Dal Degan, introduzione di Luigino Bruni e Stefano Zamagni, Milano, Vita e Pensiero, 2013 (parti scelte indicate dal docente).",
+    "L. Bruni, S. Zamagni, Economia civile. Efficienza, equità, felicità pubblica, Bologna, il Mulino, 2004.",
+    "Dispense del docente."
+   ]
+  },
+  "logica-teoria-dei-giochi-e-felicita": {
+   "sigla": "ECO 202",
+   "ore": "18",
+   "descrizione": [
+    "Il corso introduce gli studenti ai fondamenti della logica e della teoria dei giochi, analizzando il rapporto tra razionalità, decisione, cooperazione e felicità. Attraverso strumenti provenienti dalla filosofia, dalla logica e dall’economia, il corso esamina i principali modelli di scelta razionale e le dinamiche strategiche che regolano le interazioni individuali e collettive.",
+    "Particolare attenzione sarà dedicata ai problemi della cooperazione, del conflitto, della fiducia e del bene comune, mostrando come differenti strutture decisionali possano influenzare il comportamento umano e l’organizzazione sociale. Il percorso metterà inoltre in dialogo la teoria della razionalità con riflessioni filosofiche contemporanee sul benessere, la felicità e i limiti del modello dell’homo oeconomicus."
+   ],
+   "verifica": [
+    "Elaborato scritto (2000-3000 parole) su un tema concordato con i docenti ed esame orale finale sui contenuti del corso."
+   ],
+   "bibliografia": [
+    "Ken Binmore, Game Theory: A Very Short Introduction, Oxford University Press, coll. Very Short Introductions, 2007.",
+    "Riccardo Bruni, Course Notes on Finite Games and Rational Choice, vol. 14, Firenze University Press, Firenze 2019.",
+    "Luigino Bruni, Reciprocità. Dinamiche di cooperazione, economia e società civile, Bruno Mondadori, Milano 2006.",
+    "Luigino Bruni, Reciprocity, Altruism and the Civil Society: In Praise of Heterogeneity, Routledge, London 2008.",
+    {
+     "t": "Manuale (a scelta)"
+    },
+    "Vincenzo Fano, Stefano Bonzio, Alberto Corti, Introduzione alla logica. Teorie e applicazioni filosofiche, Carocci, Roma 2024.",
+    "Achille C. Varzi, John Nolt, Dennis Rohatyn, Logica, 3ª ed., McGraw-Hill Education, Milano 2022."
+   ]
+  },
+  "economia-politica": {
+   "sigla": "ECO 204",
+   "ore": "36",
+   "descrizione": [
+    "Il corso propone un’introduzione storico-teorica all’economia politica, intesa come disciplina nata nella modernità per interpretare il nesso tra ricchezza, produzione, istituzioni e forme della convivenza sociale. La prima parte ricostruisce la genesi del pensiero economico moderno, dal mercantilismo e dalla fisiocrazia alla political economy classica, con attenzione a Smith, Ricardo e Marx, fino alle svolte marginalista e keynesiana. La seconda parte presenta alcuni strumenti fondamentali dell’analisi economica contemporanea: domanda e offerta, mercato e prezzi, impresa e lavoro, moneta, inflazione, crescita, intervento pubblico, disuguaglianze e crisi. Il corso mira a fornire agli studenti una grammatica essenziale dell’economia e, insieme, una comprensione storica e critica delle sue categorie."
+   ],
+   "verifica": [
+    "La verifica consisterà in un colloquio orale finale, volto ad accertare la conoscenza dei principali autori, concetti e problemi affrontati durante il corso, la capacità di collocarli storicamente e l’uso consapevole delle categorie di base dell’economia politica. Potranno essere valorizzati anche eventuali interventi, brevi presentazioni o lavori scritti svolti durante il corso."
+   ],
+   "bibliografia": [
+    "A. Piergallini, G. Rodano, Elementi di economia politica, Giappichelli, Torino 2020.",
+    "L. Bruni, La pubblica felicità. Economia politica e political economy a confronto, Vita e Pensiero, Milano 2018.",
+    "L. Bruni, S. Zamagni, P. Santori, Lezioni di storia del pensiero economico, Il Mulino, Bologna 2020.",
+    "Dispense del docente."
+   ]
+  },
+  "antropologia-filosofica-e-ambiente": {
+   "sigla": "FIL 112",
+   "ore": "18",
+   "descrizione": [
+    "Il corso intende approfondire il nesso tra antropologia filosofica e questione ambientale, mostrando come la crisi ecologica implichi una più radicale domanda sull’uomo, sul suo potere tecnico e sul modo di abitare il mondo. Attraverso la lettura di Romano Guardini, Hans Jonas e della Laudato si’, saranno affrontati i temi della fine dell’epoca moderna, dell’ambivalenza della tecnica, della responsabilità verso il vivente e le generazioni future, e della cura della casa comune. La questione ambientale sarà presentata non solo come problema tecnico o politico, ma come sfida antropologica e morale: essa interroga l’immagine dell’uomo, il rapporto con la natura, la giustizia sociale e la possibilità di uno sviluppo umano integrale."
+   ],
+   "verifica": [
+    "La verifica dell’apprendimento si svolgerà mediante esame orale. Il colloquio accerterà la conoscenza dei testi obbligatori, la comprensione delle principali categorie antropologiche ed etiche affrontate nel corso, e la capacità di collegare la riflessione filosofica sulla tecnica con la questione ambientale contemporanea, con elementi specifici indicati dal docente."
+   ],
+   "bibliografia": [
+    "R. Guardini, La fine dell’epoca moderna. Il potere, Morcelliana, Brescia 2022.",
+    "H. Jonas, Il principio responsabilità. Un’etica per la civiltà tecnologica, a cura di P. P. Portinaro, trad. it. di P. Rinaudo, Einaudi, Torino 2009.",
+    "Francesco, Laudato si’. Lettera enciclica sulla cura della casa comune, San Paolo, Cinisello Balsamo 2015.",
+    "F.G. Menga, Etica intergenerazionale, Morcelliana, Brescia 2021, pagine scelte fornite dal docente.",
+    {
+     "t": "Bibliografia consigliata per l’approfondimento"
+    },
+    "H. Jonas, Tecnica, medicina ed etica. Prassi del principio responsabilità, Einaudi, Torino 1997.",
+    "H. Jonas, Organismo e libertà. Verso una biologia filosofica, Einaudi, Torino 1999.",
+    "E. Casetta, Filosofia dell’ambiente, Il Mulino, Bologna 2023.",
+    "S. Iovino, Filosofie dell’ambiente. Natura, etica, società, Carocci, Roma 2008.",
+    "A. Naess, Introduzione all’ecologia, ETS, Pisa 2016."
+   ]
+  },
+  "filosofie-post-coloniali-e-dialogo-tra-le-culture": {
+   "sigla": "FIL 119",
+   "ore": "18",
+   "descrizione": [
+    "In questo corso vedremo concetti come la ‘colonialità del potere’, ‘necropolitica’, ‘provincializzazione’ e ‘subalternità’ che partono di pensatori postcoloniali, cercando di decostruire e complicare le idee e l’eredità filosofiche a partire da sguardi, pensieri e tradizioni che nella storia del pensiero tendevano ad essere marginalizzati, o addirittura silenziati. Attraverso queste letture ripenseremo alle dimensioni del dialogo interculturale, sia nel campo storico, che come una sfida per la contemporaneità."
+   ],
+   "verifica": [
+    "L’esame sarà svolto attraverso la scrittura di un elaborato che verrà discusso verbalmente nel giorno dell’esame."
+   ],
+   "bibliografia": [
+    "Mbembe, Necropolitica, Ombre Corte, 2016.",
+    "E. Glissant, Filosofia della Relazione. Poesia in estensione, Mimesis, 2026.",
+    "D. Chakraborty, Provincializing Europe. Postcolonial Thought and Historical Difference, Princeton University Press, 2000.",
+    "A. Quijano, Colonialità del potere, eurocentrismo e America Latina epistemologico-politiche, in Modernità e trans-modernità. Percorsi di lettura nel pensiero decoloniale, a cura di Flavia Monceri, Edizione ETS, 2021, pp. 33-84.",
+    "G. Chakravorty Spivak, Can the Subaltern Speak? in Marxism and the Interpretation of Culture, (C. Nelson e L. Grossberg eds), MacMillan, 1988."
+   ]
+  },
+  "filosofia-politica-e-cultura-dell-incontro": {
+   "sigla": "FIL 121",
+   "ore": "36",
+   "descrizione": [
+    "Il corso propone un’analisi su vari incontri (post)coloniali e i risultati storici, narrativi e nella formazione di conoscenze su diverse aree geografiche e le rispettive popolazioni. Si esamineranno le narrazioni coloniali di vari concetti come Oriente e America Latina, così come le vicende storiche che hanno confermato queste categorie. Inoltre, tratteremo di affrontare i problemi di ri-lettura storica, per un’analisi dialogante sulle formazioni identitarie assunte dai gruppi stessi ed anche di quelle fissate dagli “altri”. Il corso intende fornire strumenti interpretativi per comprendere le logiche che sono state attuate durante i vari incontri coloniali, ed esplorarli non soltanto a livello di scontri violenti e armati, ma anche dal punto di vista della produzione e cancellazione di conoscenza."
+   ],
+   "verifica": [
+    "La valutazione finale consisterà in una tesina su un argomento concordato col docente e discusso alla fine del corso."
+   ],
+   "bibliografia": [
+    "Derrida J. e Dufourmantelle A., Sull’ospitalità. Le riflessioni di uno dei massimi filosofi contemporanei sulle società multientiche, Baldini & Castoldi, Milano 2000.",
+    "Glissant É., Poetica della Relazione, Poetica III, Quodlibet, Macerata 2019.",
+    "Mignolo W.D., L’idea di America Latina. Geostoria di una teoria decoloniale, Mimesis, Milano 2012.",
+    "Said E.W., Orientalismo. L’immagine europea dell’Oriente, Feltrinelli, 2013.",
+    "Todorov T., La Conquista dell’America. Il problema dell’«altro», Einaudi, Torino 2014.",
+    "Falcucci B., L’impero nei musei. Storie di collezioni coloniali italiani, Pacini Editore, Pisa 2025.",
+    "Muthu S., Enlightenment Against Empire, Princeton University Press, Princeton e Oxford 2003."
+   ]
+  },
+  "ontologia-della-relazione-e-filosofie-della-mediazione": {
+   "sigla": "FIL 206",
+   "ore": "36",
+   "descrizione": [
+    "Tornare a pensare la modernità nella prospettiva dell’entre è la via da seguire per rileggere una tradizione, accogliendo quel “dato relazionale” in cui fondare ogni possibile metaxy nel pensiero. La filosofia dell’entre, filosofia degli intermediari o filosofia della mediazione pone l’accento sul “tra”, sulla dimensione dei legami, delle relazioni, definendo un luogo del pensare. Tramite il recupero della via indicata da Platone con riferimento ai metaxy, è possibile tornare all’origine del pensiero per formulare una lettura della modernità e della contemporaneità relazionale e fondamentale. Il corso intende analizzare la radice platonica della metaxologia, soffermandosi su alcune delle principali formulazioni (Simposio, Repubblica, Leggi) per poi concentrarsi sui caratteri fondamentali della filosofia dell’entre come via alternativa per un’interpretazione del pensiero moderno e contemporaneo, dando particolare peso alla riflessione weiliana."
+   ],
+   "verifica": [
+    "Al termine del corso, lo studente sarà valutato mediante un esame, che si terrà in forma orale e i cui contenuti comprenderanno gli argomenti trattati a lezione. Durante la prova orale, oltre alla preparazione del candidato verranno valutate anche la padronanza lessicale e la capacità argomentativa e critica con cui i contenuti saranno veicolati."
+   ],
+   "bibliografia": [
+    "M. Marianelli, L. Mauro, M. Moschini, G. D’Anna, Anima, corpo, relazioni. Storia della filosofia da una prospettiva antropologica, vol. III, Città Nuova, Roma, ultima edizione disponibile: le parti specifiche saranno indicate dal docente a lezione.",
+    "M. Marianelli, Il luogo dell’Entre: una via per ripensare la modernità, in Id., (a cura di), Entre. La relazione oltre il dualismo metafisico, Città Nuova, Roma 2020, pp. 5-18.",
+    "M. Marianelli, Tra hasard e necessità: l’ontologia weiliana come ricerca di intermediari, in “Studium”, 3, 2020, pp. 341-370.",
+    "M. Martino, Necessità e contingenza. Note su “metaxy” e “areté” in Platone, in G. D’Anna; F.A. Gambini; M. Martino, (a cura di), Realtà, necessità, possibilità e contingenza. Prospettive filosofiche, Mimesis, Milano-Udine 2026, pp. 17-29.",
+    "M. Martino, Sul metaxy in Platone, Guerini e Associati, Milano 2022."
+   ]
+  },
+  "forme-di-umanesimo-e-modelli-di-relazionalita-tra-etica-economia-e-ambiente": {
+   "sigla": "FIL 230",
+   "ore": "18",
+   "descrizione": [
+    "Il corso si articolerà in moduli tematici, ciascuno dei quali verterà su un autore in particolare e sulla sua prospettiva filosofica personalista:",
+    "Modulo I - La “fondazione” del personalismo contemporaneo: Emmanuel Mounier e la rivista “Esprit”.",
+    "Modulo II - Il dibattito francese sul personalismo e sulle sue principali direzioni (Emmanuel Mounier, Jean Lacroix, Paul Ricœur).",
+    "Modulo III - Oltre la frontiera: il personalismo musulmano di Mohammed Aziz Lahbabi."
+   ],
+   "verifica": [
+    "Al termine del corso, lo studente sarà valutato mediante un esame, che si terrà in forma orale e i cui contenuti comprenderanno gli argomenti trattati a lezione. Durante la prova orale, oltre alla preparazione del candidato verranno valutate anche la padronanza lessicale e la capacità argomentativa e critica con cui i contenuti saranno veicolati."
+   ],
+   "bibliografia": [
+    {
+     "t": "Oltre al materiale fornito a lezione, ogni studente è invitato all’approfondimento di uno tra i seguenti testi a scelta"
+    },
+    "E. Mounier, Il personalismo, AVE, Roma 2014.",
+    "M.A. Lahbabi, Il personalismo musulmano, JacaBook, Milano 2017."
+   ]
+  },
+  "psicologia-dinamica-relazioni-e-ambiente": {
+   "sigla": "PSI 107",
+   "ore": "72",
+   "descrizione": [
+    "L’insegnamento approfondisce l’evoluzione storica e i principali modelli della psicologia dinamica, dalla psicoanalisi freudiana agli sviluppi relazionali e contemporanei. Saranno esaminati inconscio, conflitto, motivazione, angoscia e difese, relazioni oggettuali, psicologia dell’Io e del Sé, attaccamento, regolazione affettiva, mentalizzazione e costruzione della personalità. Particolare attenzione sarà dedicata al rapporto tra esperienze relazionali, funzionamento psicologico e vulnerabilità, nonché al dialogo tra prospettiva psicodinamica e ricerca empirica. Al termine, lo studente saprà utilizzare i concetti fondamentali, confrontare criticamente i principali modelli e comprenderne il rapporto con le evidenze contemporanee."
+   ],
+   "verifica": [
+    "Prova orale. La valutazione considererà correttezza e padronanza concettuale, uso del lessico disciplinare, capacità di collegare e confrontare i modelli e qualità dell’argomentazione critica."
+   ],
+   "bibliografia": [
+    "Lis, A., Mazzeschi, C., & Zennaro, A. (2002), La psicoanalisi. Un percorso concettuale tra tradizione e attualità, Carocci Editore.",
+    "Auchincloss, E. L. (2016), Il modello psicoanalitico della mente (A. Prunas, Trad.), Raffaello Cortina Editore."
+   ]
+  },
+  "teologia-sistematica-antropologia-teologica-e-prospettive-di-ontologia": {
+   "sigla": "TEO 130",
+   "ore": "36",
+   "descrizione": [
+    "Questo corso introduce alla teologia sistematica come disciplina che non si limita a commentare la Scrittura o a ripetere formule dogmatiche, ma cerca di pensare organicamente l’insieme della realtà — creazione, storia, persona umana, salvezza — a partire dalla logica interna della rivelazione cristiana. Il percorso si apre con una riflessione sul metodo e sulle fonti, per svilupparsi attorno a un centro di gravità preciso: la cristologia. Chi è Gesù Cristo? Cosa implica per il cristianesimo la confessione della sua identità per la comprensione di Dio, del mondo e dell’essere umano? Da questo fuoco si irradiano tutti gli altri temi: la dottrina trinitaria, che ripensa l’identità di Dio come comunione; la creazione come relazione costitutiva con il Logos; l’antropologia teologica, con la sua tensione tra immagine di Dio e vocazione a Cristo; il peccato e la grazia come descrizione della libertà umana sempre preceduta da un’offerta gratuita. Il corso assegna una centralità lungo il percorso all’escatologia: una speranza che non riguarda solo il futuro, ma irrompe nel presente a partire dal Cristo risorto. Per lo studente di filosofia, il corso offre un confronto serrato con le domande più radicali della tradizione occidentale."
+   ],
+   "verifica": [
+    "Verifiche scritte e colloquio."
+   ],
+   "bibliografia": [
+    "Cozzi A., Manuale Di Dottrina Trinitaria, Queriniana, Brescia 2010.",
+    "Colzani G., Antropologia Teologica, Edizioni Dehoniane Bologna, 2015.",
+    "Ancona G., Escatologia Cristiana, Queriniana, Brescia 2020.",
+    "Eicher P. (a cura di), I Concetti Fondamentali della Teologia, Queriniana, Brescia 1990."
+   ]
+  },
+  "teologia-biblica-ed-economia": {
+   "sigla": "TEO 216",
+   "ore": "36",
+   "descrizione": [
+    "Dietro il titolo generale “Teologia Biblica ed economia”, il corso esplora il modo in cui la tradizione biblica comprende la ricchezza, la povertà e la condivisione alla luce della relazione dell’uomo con Dio. Attraverso l’analisi dei principali testi dell’Antico e soprattutto del Nuovo Testamento, verranno approfondite le diverse concezioni della benedizione, dei beni materiali, della giustizia e della solidarietà che emergono nel mondo biblico.",
+    "Particolare attenzione sarà dedicata alla questione del rapporto tra benedizione divina e prosperità economica, all’insegnamento di Gesù sulla ricchezza e sul denaro, alle pratiche di comunione presenti negli Atti degli Apostoli e alla riflessione delle prime comunità cristiane, in particolare nelle lettere paoline.",
+    "L’approccio sarà prevalentemente esegetico e teologico. A partire dai testi biblici, il corso intende mostrare come le questioni economiche non costituiscano un tema marginale della rivelazione biblica, ma uno degli ambiti concreti nei quali si esprime il rapporto dell’uomo con Dio e con il prossimo. In questa prospettiva, particolare attenzione sarà dedicata al dialogo tra la riflessione biblica e alcune questioni etiche, sociali ed economiche del mondo contemporaneo."
+   ],
+   "verifica": [
+    "La valutazione finale si baserà su un colloquio orale volto a verificare la conoscenza dei principali testi biblici affrontati durante il corso e la capacità di interpretarli nel loro contesto storico e teologico. Potranno inoltre essere richiesti brevi lavori scritti o presentazioni seminariali finalizzati ad approfondire il dialogo tra i testi biblici e alcune questioni economiche, sociali o etiche contemporanee. La partecipazione attiva alle lezioni costituirà elemento positivo nella valutazione complessiva."
+   ],
+   "bibliografia": [
+    {
+     "t": "Esegesi biblica e questioni economiche"
+    },
+    "Berges U. - Hoppe R., Arm und Reich. Perspektiven des Alten und Neuen Testaments, Würzburg, Echter, 2009.",
+    "Brand A., Der Wert des Geldes. Sozialethik und Soteriologie in den synoptischen Evangelien, Brill, Schöningh, 2025.",
+    "Konradt M., Ethik im Neuen Testament, Göttingen: Vandenhoeck & Ruprecht, 2022.",
+    "Longenecker B.W. - Liebengood B.K. (eds.), Engaging Economics. New Testament Scenarios and Early Christian Reception, Grand Rapids, Eerdmans, 2009.",
+    "Söding T., «Der liebe Gott und das liebe Geld. Das Beispiel Jesu», Ökumenische Rundschau 68 (2019), 5-18.",
+    {
+     "t": "Etica cristiana e dottrina sociale"
+    },
+    "Francesco, Fratelli tutti, Libreria Editrice Vaticana, Città del Vaticano 2020.",
+    "Hays R.B., The Moral Vision of the New Testament. Community, Cross, New Creation, Edinburgh, T&T Clark, 1996.",
+    "Economia civile, Economia di Comunione ed Economia di Francesco.",
+    "Bruni L. - Zamagni S., L’economia civile, il Mulino, Bologna 2015.",
+    "Bruni L., Le levatrici d’Egitto. Un’economia della gratuità, il Mulino, Bologna 2012."
+   ]
+  }
+ }
+}
