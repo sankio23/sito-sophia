@@ -241,9 +241,12 @@ y = paragrafo(
 campo("obiettivi_specifici", x, y - 1, DX - x, maxlen=220)
 y -= INTER + 6
 
-x = casella("destina_patrimonio", SX, y)
+x = casella("destina_progetto", SX, y)
 c.setFont(GRASSETTO, FS)
-c.drawString(x, y, "al patrimonio.")
+testo = "per sostenere uno specifico progetto (specificare): "
+c.drawString(x, y, testo)
+x += larghezza(testo, GRASSETTO)
+campo("progetto_specifico", x, y, DX - x, maxlen=160)
 y -= INTER + 12
 
 # ─────────────────────────── firme e privacy ───────────────────────────
@@ -283,9 +286,8 @@ c.setFont(CORPO, 8.6)
 c.drawString(SX + larghezza("Bonifico bancario", GRASSETTO, 8.6), y,
              " a favore di: Fondazione «Per Sophia» ETS, Località Burchio c/o Polo Lionello Bonfanti,")
 y -= 11.4
-y = paragrafo(y, "50064 Figline e Incisa Valdarno (FI) — IBAN IT52 I050 1802 8000 0001 1307 055 — BIC CCRTIT2T84A "
-                 "(Banca Popolare Etica, Filiale di Firenze, via Dell'Agnolo 73/R). In alternativa, conto corrente "
-                 "postale n. 1011096771, stessa intestazione.", size=8.6, lead=11.4)
+y = paragrafo(y, "50064 Figline e Incisa Valdarno (FI) — IBAN IT35 J050 1802 8000 0000 0130 705 — BIC ETICIT22XXX "
+                 "(Banca Popolare Etica, Filiale di Firenze, via Dell'Agnolo 73/R).", size=8.6, lead=11.4)
 y -= 3
 c.setFont(GRASSETTO, 8.6)
 c.drawString(SX, y, "Il presente modulo dovrà essere inviato:")

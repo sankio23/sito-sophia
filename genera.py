@@ -806,61 +806,40 @@ def genera_indice_corsi(corsi):
                   sezione='studiare', corrente='corsi/index.html')
 
 
+def cognome(nome):
+    """Chiave alfabetica: tiene insieme i cognomi composti."""
+    parti = nome.split()
+    for i, x in enumerate(parti[1:], 1):
+        if x in ('Van', 'Lo', 'Calder\u00f3n') or i == len(parti) - 1:
+            return slug(' '.join(parti[i:]))
+    return slug(nome)
+
+
 def genera_indice_docenti(docenti, categorie, profondita=0):
+    """Il corpo accademico per qualifica, nell'ordine di dati/docenti.json.
+    Chi insegna nei corsi di laurea sta nella propria categoria, con il
+    numero degli insegnamenti nella scheda. Chi ha una categoria non elencata
+    (docenti a contratto) conserva la pagina personale, collegata dai corsi."""
+    PRE = '../' * profondita
+
     def scheda(d):
         foto = (f'<img src="{esc(d["foto"])}" alt="{esc(d["nome"])}" loading="lazy" data-initials="{esc(d["iniziali"])}">'
                 if d['foto'] else f'<span class="avatar-fallback" aria-hidden="true">{esc(d["iniziali"])}</span>')
         n = len(d['corsi'])
-        extra = d['ruolo'].split(' · ')[0] if ' · ' in d['ruolo'] else ''
-        insegna = (f'<div class="dept">{n} insegnament{"o" if n == 1 else "i"}</div>' if n else '')
+        extra = d['ruolo'].split(' \u00b7 ')[0] if ' \u00b7 ' in d['ruolo'] else ''
         return f'''        <a class="person" href="{PRE}docenti/{d['slug']}.html">
           <div class="photo">{foto}</div>
           <h3>{esc(d['nome'])}</h3>
-          <div class="role">{esc(d['qualifica'] or 'Docente')}</div>
-          {f'<div class="dept">{esc(extra)}</div>' if extra else ''}
-          {insegna}
+          {f'<div class="role">{esc(extra)}</div>' if extra else ''}
+          {f'<div class="dept">{n} insegnament{"o" if n == 1 else "i"}</div>' if n else ''}
         </a>'''
 
-    PRE = '../' * profondita
-
-    # In evidenza: chi ha insegnamenti attivi nei corsi di laurea,
-    # con il ruolo accademico tra parentesi. Il raggruppamento per
-    # qualifica resta sotto, per chi non insegna quest'anno.
-    ETICH_SING = {c['chiave']: c.get('singolare') for c in categorie}
-    squadra = sorted((d for d in docenti.values() if d['corsi']),
-                     key=lambda x: x['nome'].split()[-1])
-    con_corsi = {d['slug'] for d in squadra}
-
-    def scheda_squadra(d):
-        foto = (f'<img src="{esc(d["foto"])}" alt="{esc(d["nome"])}" loading="lazy" data-initials="{esc(d["iniziali"])}">'
-                if d['foto'] else f'<span class="avatar-fallback" aria-hidden="true">{esc(d["iniziali"])}</span>')
-        n = len(d['corsi'])
-        return f'''        <a class="person" href="{PRE}docenti/{d['slug']}.html">
-          <div class="photo">{foto}</div>
-          <h3>{esc(d['nome'])}</h3>
-          <div class="role">({esc(d['qualifica'] or 'Docente')})</div>
-          <div class="dept">{n} {'insegnamento' if n == 1 else 'insegnamenti'}</div>
-        </a>'''
-
-    filtri = [f'<a href="#squadra">Con insegnamenti <span>{len(squadra)}</span></a>']
-    sezioni = f'''
-      <section class="people-section" id="squadra">
-        <h2>Chi insegna nell'A.A. 2026/2027</h2>
-        <p class="sub">I docenti titolari di insegnamento nel Baccalaureato e nella Licenza magistrale, con il ruolo accademico tra parentesi.</p>
-        <div class="people-grid">
-{''.join(scheda_squadra(d) for d in squadra)}
-        </div>
-      </section>'''
-
-    per_cat = {}
-    for d in docenti.values():
-        if d['slug'] in con_corsi:
-            continue
-        per_cat.setdefault(d['categoria'], []).append(d)
-
+    filtri, sezioni = [], ''
     for cat in categorie:
         k = cat['chiave']
-        gruppo = sorted(per_cat.get(k, []), key=lambda x: x['nome'].split()[-1])
+        # il Rettore apre la propria categoria, poi ordine alfabetico
+        gruppo = sorted((d for d in docenti.values() if d['categoria'] == k),
+                        key=lambda x: (not x['ruolo'].startswith('Rettore'), cognome(x['nome'])))
         if not gruppo:
             continue
         filtri.append(f'<a href="#{k}">{esc(cat["etichetta"])} <span>{len(gruppo)}</span></a>')
@@ -874,7 +853,7 @@ def genera_indice_docenti(docenti, categorie, profondita=0):
       </section>'''
 
     corpo = f'''{intestazione('Docenti', 'Persone',
-        f"{len(docenti)} docenti. In apertura chi insegna nei corsi di laurea di quest’anno; a seguire il resto del corpo accademico, per qualifica.", None)}
+        'Professori stabili, ricercatori, visiting professor ed emeriti dell\u2019Istituto.', None)}
 
 <nav class="indice-categorie" aria-label="Categorie di docenti">
   <div class="wrap">{''.join(filtri)}</div>
@@ -885,7 +864,7 @@ def genera_indice_docenti(docenti, categorie, profondita=0):
   </div>
 </section>'''
     return pagina(profondita, 'Docenti',
-                  "I docenti dell'Istituto Universitario Sophia: chi insegna nei corsi di laurea e il corpo accademico, con i rispettivi insegnamenti.",
+                  "I docenti dell'Istituto Universitario Sophia: professori stabili, ricercatori, visiting professor ed emeriti, con i rispettivi insegnamenti.",
                   [('Home', 'index.html'), ('Docenti', None)], corpo,
                   sezione='istituto', corrente='docenti.html')
 

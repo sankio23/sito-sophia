@@ -96,7 +96,7 @@
       spunta('quota_contribuente'); scrivi('importo_contribuente', euro); scrivi('anni_contribuente', anni);
     }
 
-    if (val('Destinazione') === 'Al patrimonio') spunta('destina_patrimonio');
+    if (val('Destinazione') === 'Uno specifico progetto') { spunta('destina_progetto'); scrivi('progetto_specifico', val('Obiettivo specifico')); }
     else { spunta('destina_gestione'); scrivi('obiettivi_specifici', val('Obiettivo specifico')); }
 
     campi.flatten();

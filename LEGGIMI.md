@@ -158,8 +158,9 @@ inviato ai docenti, non a voce.
 
 `persone.html` non esiste più. Al suo posto:
 
-- **`docenti.html`** — i 36 docenti divisi nelle sette categorie, con barra di
-  ancore in alto. Ogni scheda porta alla pagina personale in `docenti/<nome>.html`.
+- **`docenti.html`** — i 31 docenti nelle quattro categorie del sito ufficiale (stabili,
+  ricercatori, visiting, emeriti), con barra di ancore in alto. Ogni scheda porta alla
+  pagina personale in `docenti/<nome>.html`.
 - **`staff.html`** — le 12 persone dello staff e gli organi di ateneo
   (autorità personali, collegiali, organismi operativi), all'ancora `#organi`.
 
@@ -171,15 +172,13 @@ nuove pagine; il menu ha ora le voci **Docenti** e **Staff**.
 | File | Contenuto | Provenienza |
 |---|---|---|
 | `dati/piano-baccalaureato.json` | piano di studi | `PianodistudioBaccalaureato.pdf` |
-| `dati/docenti.json` | 36 docenti in 7 categorie | pagina docenti ufficiale, 8 agosto 2026 |
+| `dati/docenti.json` | 31 docenti in 4 categorie, più Cecilia Ricci (a contratto) | pagina docenti ufficiale, 30 dicembre 2026 |
 | `dati/staff.json` | 12 persone | pagina staff ufficiale, 8 agosto 2026 |
 | `dati/organi.json` | organi di ateneo | pagina organi di ateneo, 8 agosto 2026 |
 
-Le categorie dei docenti e i loro numeri (stabili 6, incaricati 3, invitati 3,
-ricercatori 8, visiting 4, emeriti 10) corrispondono a quelli del sito attuale.
-La settima, «Docenti a contratto», non esiste nel sito attuale: raccoglie Irene
-Severi e Cecilia Ricci, titolari di insegnamento nel Baccalaureato ma assenti
-dall'elenco pubblico.
+Le categorie e i loro numeri (stabili 6, ricercatori 10, visiting 5, emeriti 10)
+corrispondono al sito attuale. Cecilia Ricci, titolare di Estetica ma assente
+dall'elenco pubblico, conserva la pagina personale e non compare in `docenti.html`.
 
 ### Marchio dell'ateneo convenzionato
 

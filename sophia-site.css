@@ -1329,3 +1329,14 @@ nav.main > ul > li.nav-sostieni > a[aria-current="page"]{
   /* su schermi stretti anche il titolo del marchio va a capo pulito */
   .fond-marchio{font-size:14px}
 }
+
+/* --- due fotografie nella pagina del campus --- */
+.campus-foto{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px}
+.campus-foto img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius-lg)}
+@media(max-width:700px){.campus-foto{grid-template-columns:1fr}}
+
+/* --- indice docenti: categorie vicine e titolo staccato dalle foto --- */
+section.people-section{padding:0;margin-top:64px}
+section.people-section:first-child{margin-top:0}
+.people-section > h2{margin-bottom:22px}
+.people-section > h2:has(+ .sub){margin-bottom:6px}

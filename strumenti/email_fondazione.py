@@ -124,8 +124,8 @@ def mail_aderente(d):
           <p style="margin:0 0 12px;font:600 11px {SANS};letter-spacing:.16em;text-transform:uppercase;color:{ORO}">Coordinate per il versamento</p>
           <p style="margin:0;font:400 14px/1.75 {SANS};color:#E7ECF3">
             Fondazione «Per Sophia» ETS · Banca Popolare Etica, Filiale di Firenze<br>
-            <span style="font:600 15px {SANS};color:#fff;letter-spacing:.02em">IT52 I050 1802 8000 0001 1307 055</span><br>
-            BIC CCRTIT2T84A &nbsp;·&nbsp; c/c postale 1011096771
+            <span style="font:600 15px {SANS};color:#fff;letter-spacing:.02em">IT35 J050 1802 8000 0000 0130 705</span><br>
+            BIC ETICIT22XXX
           </p>
         </td></tr>
       </table>
